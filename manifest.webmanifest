@@ -1,0 +1,10 @@
+{
+  "name": "IMPACT 2027 \u2014 Personal Growth System",
+  "short_name": "IMPACT 2027",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090d18",
+  "theme_color": "#090d18",
+  "description": "Personal development, schedule, education, skills, fitness and PKR finance tracker.",
+  "icons": []
+}
